@@ -10,5 +10,7 @@ arch:
   - amd64
 ports:
   7745/tcp: 7745
+map:
+  - addon_config:rw
 webui: "http://[HOST]:[PORT:7745]"
 image: "ghcr.io/jscarrott/homebox-addon-{arch}"
