@@ -8,5 +8,7 @@ labels:
   org.opencontainers.image.description: "Run Homebox inside Home Assistant"
   org.opencontainers.image.source: "https://github.com/jscarrott/homebox-addon"
   org.opencontainers.image.licenses: "Apache-2.0"
+map:
+  - addon_config:rw
 args:
   TEMPIO_VERSION: "2021.09.0"
